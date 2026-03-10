@@ -42,6 +42,8 @@ task-management-app/
 
 ## Setup
 
+You can clone this project using: https://github.com/max-zaki/task-management-app.git
+
 ### 1. Database
 
 Make sure your MySQL server is running and the database exists:
@@ -71,11 +73,11 @@ pip install -r requirements.txt
 
 Copy and edit environment variables (already configured if cloned with `.env`):
 ```
-AUTH0_DOMAIN=dev-tt6nr8wgo0ri2zyz.us.auth0.com
-AUTH0_AUDIENCE=https://dev-tt6nr8wgo0ri2zyz.us.auth0.com/api/v2/
+AUTH0_DOMAIN=...
+AUTH0_AUDIENCE=...
 DB_HOST=localhost
 DB_PORT=3306
-DB_NAME=task_mgmt_db
+DB_NAME=...
 DB_USER=root
 DB_PASSWORD=<your-password>
 ```
